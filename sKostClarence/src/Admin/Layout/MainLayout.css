@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f6; /* Warna latar belakang global */
+  color: #333; /* <--- Opsional: Tambahkan ini untuk warna teks default seluruh aplikasi */
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  padding: 0;
+  flex-grow: 1;
+  background-color: transparent; /* Biarkan halaman mengatur background sendiri */
+  border-radius: 0;
+  margin: 0;
+  box-shadow: none;
+  color: #333;
+}

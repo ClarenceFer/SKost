@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  padding: 15px;
+  flex-grow: 1;
+  background-color: #fdfdfd;
+  border-radius: 8px;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  color: #333;
+  overflow-x: auto;
+}
+
+/* Responsive styles */
+@media (min-width: 640px) {
+  .page-content {
+    padding: 20px;
+    margin: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-content {
+    padding: 25px;
+    margin: 18px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-content {
+    padding: 30px;
+    margin: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .page-content {
+    padding: 40px;
+    margin: 25px;
+  }
+}
+
+/* Navbar responsive styles */
+.responsive-navbar {
+  flex-wrap: wrap;
+}
+
+.responsive-navbar .navbar-left h3 {
+  font-size: 14px;
+}
+
+@media (min-width: 640px) {
+  .responsive-navbar .navbar-left h3 {
+    font-size: 16px;
+  }
+  
+  .responsive-navbar {
+    padding: 0 20px !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .responsive-navbar .navbar-left h3 {
+    font-size: 18px;
+  }
+  
+  .responsive-navbar {
+    padding: 0 25px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-navbar .navbar-left h3 {
+    font-size: 20px;
+  }
+  
+  .responsive-navbar {
+    padding: 0 30px !important;
+  }
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .navbar-right {
+    gap: 12px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar-right {
+    gap: 16px;
+  }
+}

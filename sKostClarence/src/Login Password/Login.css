@@ -1,0 +1,115 @@
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #001529;
+}
+
+/* Latar belakang */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #001529;
+}
+
+/* Kartu Login */
+.login-card {
+  background: #ffffff;
+  padding: 2.8rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #001529;
+  margin-bottom: 0.3rem;
+}
+
+.login-subtitle {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 1.8rem;
+}
+
+/* Form */
+.login-form .form-group {
+  margin-bottom: 1.4rem;
+  text-align: left;
+}
+
+.login-form label {
+  display: block;
+  color: #001529;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #001529;
+  box-shadow: 0 0 0 3px rgba(0, 21, 41, 0.2);
+  outline: none;
+}
+
+/* Tombol */
+.login-button {
+  width: 100%;
+  background-color: #001529;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #002a52;
+  transform: translateY(-2px);
+}
+
+/* Teks bawah */
+.register-text {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.register-link {
+  color: #001529;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f6; /* Warna latar belakang global */
+  color: #333; 
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  padding: 30px;
+  flex-grow: 1;
+  background-color: #fdfdfd; /* Latar belakang terang */
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  color: #333; 
+}
